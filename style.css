@@ -17,3 +17,19 @@ body {
 .botao-instagram:hover {
     background-color: #C13584;
 }
+
+
+.meus-videos {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.meus-videos h2 {
+    color: #E1306C;
+}
+
+.meus-videos video {
+    max-width: 500px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
