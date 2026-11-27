@@ -1,0 +1,19 @@
+
+body {
+    background-color: #FFF2CC;
+}
+
+.botao-instagram {
+    display: inline-block;
+    background-color: #E1306C;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.botao-instagram:hover {
+    background-color: #C13584;
+}
