@@ -33,3 +33,35 @@ body {
     border-radius: 12px;
     margin-top: 15px;
 }
+
+.video-youtube {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.video-youtube h2 {
+    color: #E1306C;
+}
+
+.video-youtube iframe {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 12px;
+}
+
+.controle-musica {
+    text-align: center;
+    margin: 25px;
+}
+
+.controle-musica button {
+    background-color: #E1306C;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
