@@ -1,6 +1,6 @@
 
 body {
-    background-color: #FFF2CC;
+    background-color: #f9e5f3;
 }
 
 .botao-instagram {
@@ -64,4 +64,210 @@ body {
     border-radius: 25px;
     cursor: pointer;
     font-size: 15px;
+}
+.botao-sobre {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background-color: #f4b6c8;
+    color: #6b3650;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-sobre:hover {
+    background-color: #e994b3;
+    transform: translateY(-3px);
+}
+
+/* VISUAL GERAL DO SITE */
+
+body {
+    background-color: #f9e5f3;
+    color: #5C4650;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: linear-gradient(135deg, #F8C8D8, #f9e5f3);
+    text-align: center;
+    padding: 45px 20px;
+    border-radius: 0 0 30px 30px;
+}
+
+header h1 {
+    color: #B94F7C;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #76566A;
+    font-size: 17px;
+}
+
+/* SEÇÕES */
+
+section {
+    background-color: #f2e3ea;
+    margin: 30px auto;
+    padding: 25px;
+    max-width: 900px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(150, 100, 120, 0.10);
+}
+
+section h2 {
+    color: #C65386;
+}
+
+/* IMAGENS */
+
+section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+/* APRESENTAÇÃO SOBRE MIM */
+
+.apresentacao {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+.foto-apresentacao {
+    flex: 0 0 35%;
+}
+
+.foto-apresentacao img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 5px 18px rgba(150, 100, 120, 0.2);
+}
+
+.texto-apresentacao {
+    flex: 1;
+}
+
+.texto-apresentacao h2 {
+    color: #C65386;
+}
+
+.texto-apresentacao p {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 700px) {
+    .apresentacao {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .foto-apresentacao img {
+        height: 300px;
+    }
+}
+
+/* SEÇÃO MEUS PROJETOS */
+
+.meus-projetos {
+    text-align: center;
+}
+
+.meus-projetos > p {
+    color: #76566A;
+    margin-bottom: 25px;
+}
+
+.conteudo-projetos {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.foto-projetos {
+    flex: 0 0 40%;
+}
+
+.foto-projetos img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(150, 100, 120, 0.15);
+}
+
+.lista-projetos {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.card-projeto {
+    display: block;
+    padding: 22px;
+    background-color: #FCE4EF;
+    color: #6B3650;
+    text-decoration: none;
+    border: 1px solid #F4B6D2;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.card-projeto:hover {
+    background-color: #F8C8DF;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(150, 100, 120, 0.15);
+}
+
+.card-projeto h3 {
+    color: #B94F7C;
+    margin: 8px 0;
+}
+
+.card-projeto p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card-projeto span {
+    font-size: 25px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+    .conteudo-projetos {
+        flex-direction: column;
+    }
+
+    .foto-projetos {
+        width: 100%;
+    }
+
+    .foto-projetos img {
+        height: 280px;
+    }
+
+    .lista-projetos {
+        width: 100%;
+    }
 }
