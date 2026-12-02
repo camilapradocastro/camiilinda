@@ -139,7 +139,7 @@ section img {
 .apresentacao {
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items:  flex-start;
     gap: 40px;
     max-width: 1100px;
     margin: 40px auto;
@@ -269,5 +269,295 @@ section img {
 
     .lista-projetos {
         width: 100%;
+    }
+}
+
+
+/* MINHAS HABILIDADES - ESTILO MINIMALISTA */
+
+.minhas-habilidades {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 30px;
+}
+
+.minhas-habilidades h2 {
+    text-align: center;
+    color: #C65386;
+    margin-bottom: 10px;
+}
+
+.subtitulo-habilidades {
+    text-align: center;
+    color: #76566A;
+    margin-bottom: 30px;
+}
+
+.lista-habilidades {
+    max-width: 650px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 35px;
+}
+
+.habilidade {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #F4D5E2;
+}
+
+.icone-habilidade {
+    font-size: 27px;
+    flex-shrink: 0;
+}
+
+.habilidade h3 {
+    color: #B94F7C;
+    font-size: 17px;
+    margin: 0 0 4px;
+}
+
+.habilidade p {
+    color: #76566A;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 600px) {
+    .lista-habilidades {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .minhas-habilidades {
+        padding: 20px;
+    }
+}
+
+
+/* MINHA TRAJETÓRIA PROFISSIONAL */
+
+.trajetoria-home {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+}
+
+.trajetoria-home h2 {
+    text-align: center;
+    color: #C65386;
+    margin-bottom: 30px;
+}
+
+.conteudo-trajetoria {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    text-align: left;
+}
+
+.foto-trajetoria {
+    flex: 0 0 40%;
+}
+
+.foto-trajetoria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(150, 100, 120, 0.2);
+}
+
+.texto-trajetoria {
+    flex: 1;
+}
+
+.texto-trajetoria h3 {
+    color: #B94F7C;
+    font-size: 22px;
+}
+
+.texto-trajetoria p {
+    color: #76566A;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 700px) {
+    .conteudo-trajetoria {
+        flex-direction: column;
+    }
+
+    .foto-trajetoria {
+        width: 100%;
+    }
+
+    .foto-trajetoria img {
+        height: 280px;
+    }
+
+    .texto-trajetoria {
+        width: 100%;
+    }
+}
+
+/* MEUS FAVORITOS */
+
+.secao-favoritos {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 30px;
+}
+
+.secao-favoritos h2 {
+    text-align: center;
+    color: #C65386;
+    margin-bottom: 30px;
+}
+
+.grade-favoritos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card-favorito {
+    background-color: #FFF5F8;
+    border: 1px solid #F4D5E2;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.card-favorito:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(150, 100, 120, 0.12);
+    background-color: #FCE8F0;
+}
+
+.card-favorito span {
+    font-size: 32px;
+}
+
+.card-favorito h3 {
+    color: #B94F7C;
+    margin: 12px 0 8px;
+}
+
+.card-favorito p {
+    color: #76566A;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 600px) {
+    .grade-favoritos {
+        grid-template-columns: 1fr;
+    }
+
+    .secao-favoritos {
+        padding: 20px;
+    }
+}
+
+/* TRAJETÓRIA PROFISSIONAL */
+
+.linha-profissional {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 30px;
+}
+
+.linha-profissional h2 {
+    text-align: center;
+    color: #C65386;
+    margin-bottom: 40px;
+}
+
+.linha-profissional .item-tempo {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.linha-profissional .marcador-tempo {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #D96B9B;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(150, 70, 110, 0.2);
+}
+
+.linha-profissional .conteudo-tempo {
+    flex: 1;
+    background-color: #FFFAF5;
+    border: 1px solid #F4B6D2;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.linha-profissional .conteudo-tempo:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(150, 100, 120, 0.12);
+}
+
+.linha-profissional .conteudo-tempo h3 {
+    color: #B94F7C;
+    margin: 0 0 8px;
+}
+
+.linha-profissional .conteudo-tempo span {
+    display: inline-block;
+    background-color: #FCE4EF;
+    color: #A34870;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.linha-profissional .conteudo-tempo p {
+    color: #76566A;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    .linha-profissional {
+        padding: 20px;
+    }
+
+    .linha-profissional .item-tempo {
+        gap: 12px;
+    }
+
+    .linha-profissional .marcador-tempo {
+        width: 42px;
+        height: 42px;
+        font-size: 13px;
     }
 }
