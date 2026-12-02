@@ -561,3 +561,63 @@ section img {
         font-size: 13px;
     }
 }
+
+/* GALERIA DE LIVROS */
+
+.subtitulo-favoritos {
+    text-align: center;
+    color: #76566A;
+    margin-bottom: 30px;
+}
+
+.galeria-livros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.livro {
+    text-align: center;
+    padding: 12px;
+    transition: 0.3s ease;
+}
+
+.livro:hover {
+    transform: translateY(-5px);
+}
+
+.livro img {
+    width: 100%;
+    max-width: 180px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(150, 100, 120, 0.15);
+}
+
+.livro h3 {
+    color: #B94F7C;
+    font-size: 16px;
+    margin: 12px 0 5px;
+}
+
+.livro p {
+    color: #76566A;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 600px) {
+    .galeria-livros {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .livro img {
+        height: 220px;
+    }
+}
